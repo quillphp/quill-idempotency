@@ -1,0 +1,24 @@
+{
+    "name": "quillphp/idempotency",
+    "description": "Idempotency middleware for the Quill PHP framework",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "quillphp/quill": "^0.0.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Quill\\Idempotency\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Quill\\": "../../quill/src/",
+            "Quill\\Idempotency\\Tests\\": "tests/"
+        }
+    }
+}
